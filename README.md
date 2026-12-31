@@ -3,7 +3,8 @@
 Jogo de sobrevivência low poly em uma ilha pós-apocalíptica, para Windows. Sozinho ou com até 4 amigos.
 
 - **História:** Helena foi trabalhar na ilha e nunca voltou. Oito capítulos, oito chefões e quatro finais.
-- **Sobrevivência:** a ilha inteira aberta. Explore, construa a base, faça amizade com os moradores e aguente as noites.
+- **Sobrevivência:** a ilha inteira aberta, e todos já começam com todas as armas e o poder da Fera. Explore, construa a base, faça amizade com os moradores e aguente as noites.
+- **Com amigos:** tiro e golpe acertam os outros jogadores. Quem cai tem 30 segundos para ser levantado por um amigo (chegue perto e use), ou para ser finalizado. Dá para um X2.
 - Carros e motos, chuva, neve, noite, rios e lagos, primeira e terceira pessoa.
 - Teclado e mouse ou controle (PS5 por cabo ou Bluetooth, e Xbox). As teclas e os botões podem ser trocados em **Opções**.
 
